@@ -26,17 +26,17 @@ The colorscheme applies colors based on code function rather than arbitrary synt
 
 The plugin provides two distinct variants, designed for different lighting environments while maintaining the exact same semantic hierarchy:
 
-*   **MonarchShades-Dusk:** High-contrast dark theme on a deep aubergine background.
-*   **MonarchShades-Dawn:** Low-fatigue light theme on a warm, peachy sepia background.
-*   **MonarchShades-transparent:** Transparent variant of the dark theme.
+*   **monarchdusk:** High-contrast dark theme on a deep aubergine background.
+*   **monarchdawn:** Low-fatigue light theme on a warm, peachy sepia background.
+*   **monarchshades-transparent:** Transparent variant of the dark theme.
 
 <pre>
 
-monarchshades-dawn
-<img src="https://codeberg.org/monarchsyscall/monarchshades.nvim/raw/branch/main/preview/monarchshades-dawn.png" alt="MonarchShades-Dawn">
-
-monarchshades-dusk
+monarchdusk
 <img src="https://codeberg.org/monarchsyscall/monarchshades.nvim/raw/branch/main/preview/monarchshades-dusk.png" alt="MonarchShades-Dusk">
+
+monarchdawn
+<img src="https://codeberg.org/monarchsyscall/monarchshades.nvim/raw/branch/main/preview/monarchshades-dawn.png" alt="MonarchShades-Dawn">
 
 </pre>
 
@@ -52,7 +52,7 @@ Using `lazy.nvim`:
     priority = 1000,
     config = function()
         -- Load the dark variant
-        vim.cmd.colorscheme("monarhdawn")
+        vim.cmd.colorscheme("monarhdusk")
         
         -- Or load the transparent variant
         -- vim.cmd.colorscheme("monarchshades-transparent")
@@ -80,7 +80,7 @@ vim.cmd.colorscheme("MonarchShades-Dusk")
 ```
 
 For a transparent variant, use the dedicated entry point:
-*   `vim.cmd.colorscheme("MonarchShades-transparent")`
+*   `vim.cmd.colorscheme("monarchshades-transparent")`
 
 ## Integrations
 
