@@ -52,7 +52,7 @@ Using `lazy.nvim`:
     priority = 1000,
     config = function()
         -- Load the dark variant
-        vim.cmd.colorscheme("monarhdusk")
+        vim.cmd.colorscheme("monarchdusk")
         
         -- Or load the transparent variant
         -- vim.cmd.colorscheme("monarchshades-transparent")
